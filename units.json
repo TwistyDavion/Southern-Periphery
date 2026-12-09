@@ -1,15 +1,14 @@
-
 {
   "version": 1796688014817,
   "units": [
     {
-      "name": "BMGurkha_GUR1X",
+      "name": "BMGurkha II",
       "id": -1,
       "chassis": "Gurkha",
-      "model": "GUR-1X",
-      "year": 3047,
-      "weightClass": "Light",
-      "tons": 35.0,
+      "model": "GUR-4X (Reaper)",
+      "year": 3067,
+      "weightClass": "Medium",
+      "tons": 40.0,
       "bv": 953,
       "offSpeedFactor": 1.5,
       "pv": 19,
@@ -128,28 +127,28 @@
       "crewSize": 1,
       "icon": "meks/Gurkha.png",
       "sheets": ["mek/BMGurkha_GUR1X.svg"],
-      "unitFile": "Gurkha GUR-1X.mtf",
+      "unitFile": "Gurkha II GUR-4X.mtf",
       "as": {
-        "specials": ["ENE", "MEL", "C3S"],
+        "specials": ["ENE", "MEL", "C3S", "ECM"],
         "MVm": {
-          "": 12
+          "": 14
         },
-        "PV": 29,
+        "PV": 32,
         "MVp": "",
-        "SZ": 1,
-        "OV": 1,
-        "MV": "12\"",
+        "SZ": 2,
+        "OV": 0,
+        "MV": "14\"",
         "usesTh": false,
         "usesArcs": false,
         "Str": 2,
         "Th": -1,
-        "TMM": 2,
+        "TMM": 3,
         "usesOV": true,
         "TP": "BM",
         "Arm": 6,
         "dmg": {
           "dmgM": "1",
-          "dmgL": "1",
+          "dmgL": "0",
           "dmgE": "0",
           "dmgS": "2"
         },
